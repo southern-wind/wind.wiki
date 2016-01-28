@@ -1,1 +1,1 @@
-Welcome to the wind wiki!
+Welcome to the Southern-WiND wiki!
