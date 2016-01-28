@@ -162,4 +162,6 @@ You can create these files if you want to overwrite some language values to perf
 Create a file named startup.html into `config/` folder. You can place any information in (X)HTML format. This page will be displayed in the first page of the project.
 
 ### config/mylogo.png
-Create a file named mylogo.png into `config/` folder. This logo will be displayed by the selected template in the appropriate place (if it is supported).
+The logo image size should be 220w x 90h
+
+Create a file named mylogo.png in `config/` folder. This logo will be displayed by the selected template in the appropriate place (if it is supported).
