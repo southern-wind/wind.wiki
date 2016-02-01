@@ -1,5 +1,13 @@
 # Fresh Install
 
+Requirements
+* MariaDB or Mysql
+* php5 (or newer)
+* php5-mysql
+* php5-gd
+* web server (ie apache)
+
+Install
 * Clone the github dir.
 ```
 git clone https://github.com/wind-project/wind.git
@@ -21,6 +29,13 @@ http://<server-address>/install/
 * Note WiND updates prior to the fork of version 1.1-0-a1 are compatible with updates to S-WiND using this method.
 * Always Backup your database and WiND folders before upgrading (You've been warned)
 
+Pull in the new version (providing you've installed via git clone above)
+```
+cd <dir-to-wind>/wind/
+git pull
+```
+
+update the db
 ```
 cd <dir-to-wind>/wind/tools/
 php update.php
